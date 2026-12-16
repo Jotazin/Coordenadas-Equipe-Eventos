@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coordenadas de eventos • Alta RJ</title>
+<meta name="description" content="Catálogo de locais e coordenadas para eventos da Alta RJ.">
+<link rel="icon" href="marca.svg">
+<link rel="stylesheet" href="estilo.css">
+<script defer src="locais.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><img src="alta.webp" style="object-fit:contain" width="41" height="44" alt=""><div><span>Equipe <b>Eventos</b></span><small>ALTA RJ</small></div></div>
+<div class="tools"><a href="https://discord.com/channels/1338285161141506068/1429558280274837596" target="_blank" rel="noreferrer"><i data-i="discord"></i>#cds-eventos</a><span class="sep"></span><button id="theme" class="square" aria-label="Ativar tema claro"><i data-i="sun"></i></button></div>
+</div></header>
+<main>
+<div class="hero"><div class="wrap intro">
+<div class="fest" aria-hidden="true"></div>
+<h1>Coordenadas de <em>eventos</em></h1>
+<label class="search"><i data-i="search"></i><input id="query" type="search" autocomplete="off" aria-label="Buscar por nome ou coordenadas" placeholder="Buscar por nome ou coordenadas..." spellcheck="false"><kbd>/</kbd><button id="clear" hidden aria-label="Limpar busca"><i data-i="x"></i></button></label>
+</div></div>
+<section class="wrap" aria-label="Catálogo">
+<div class="toolbar">
+<nav aria-label="Filtrar locais">
+<button id="all" aria-pressed="true">Todos os locais <span id="total"></span></button>
+<button id="fav" aria-pressed="false"><i data-i="heart"></i>Favoritos <span id="nFav" hidden></span></button>
+</nav>
+<div class="tools">
+<label class="order"><i data-i="sort"></i><select id="order" aria-label="Ordenar locais"><option value="original">Padrão</option><option value="az">Nome A–Z</option><option value="za">Nome Z–A</option><option value="new">Recentes</option><option value="old">Antigos</option></select><i data-i="chevron"></i></label>
+<div class="views"><button class="square" id="grid" aria-label="Ver em grade" aria-pressed="true"><i data-i="grid"></i></button><button class="square" id="list" aria-label="Ver em lista" aria-pressed="false"><i data-i="list"></i></button></div>
+</div>
+</div>
+<div id="results" role="status" class="sr"></div>
+<div id="cards"></div>
+<div id="empty" hidden><i data-i="search"></i><h2></h2><p></p><button class="copy" id="reset">Ver todos os locais</button></div>
+</section></main>
+<dialog id="viewer" aria-labelledby="caption">
+<div class="frame"><div id="photo"><img alt="" id="full"></div>
+<div class="detail"><div><h2 id="caption"></h2><code id="position"></code></div><button class="copy" id="copyFull"></button></div>
+<button class="overlay close" id="close" aria-label="Fechar imagem" autofocus><i data-i="x"></i></button>
+</div></dialog>
+<div id="notice" role="status" hidden></div>
+<noscript>Ative o JavaScript para consultar os locais.</noscript>
+</body></html>
