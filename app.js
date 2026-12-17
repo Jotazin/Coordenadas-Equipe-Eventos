@@ -102,6 +102,7 @@ function openImage(item){
   viewer.showModal();
 }
 viewer.onclose=()=>{
+  if(viewer.open)return;
   full.onload=full.onerror=null;
   full.removeAttribute('src');
 };
